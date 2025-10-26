@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Insumo</title>
+</head>
+<body>
+<h1>Cadastro de Insumo</h1>
+
+<form th:action="@{/insumos/salvar}" th:object="${insumo}" method="post">
+    <div>
+        <label>Nome:</label>
+        <input type="text" th:field="*{nome}" required />
+    </div>
+    <div>
+        <label>Quantidade:</label>
+        <input type="number" th:field="*{quantidade}" required />
+    </div>
+    <div>
+        <label>Quantidade Mínima:</label>
+        <input type="number" th:field="*{quantidadeMinima}" required />
+    </div>
+    <div>
+        <label>Data de Validade:</label>
+        <input type="date" th:field="*{dataValidade}" required />
+    </div>
+    <div>
+        <label>Categoria:</label>
+        <input type="text" th:field="*{categoria}" required />
+    </div>
+    <div>
+        <label>Fornecedor:</label>
+        <input type="text" th:field="*{fornecedor}" required />
+    </div>
+    <button type="submit">Salvar</button>
+</form>
+
+
+<br/>
+<a th:href="@{/insumos/consulta}">Voltar à Consulta</a>
+</body>
+</html>

@@ -1,0 +1,11 @@
+/Users/lucasserrano/Downloads/SmartClinic_Project/src/main/java/com/smartclinic/dto/InsumoUpdateDTO.java
+/Users/lucasserrano/Downloads/SmartClinic_Project/src/main/java/com/smartclinic/dto/InsumoDTO.java
+/Users/lucasserrano/Downloads/SmartClinic_Project/src/main/java/com/smartclinic/exception/ResourceNotFoundException.java
+/Users/lucasserrano/Downloads/SmartClinic_Project/src/main/java/com/smartclinic/repository/InsumoRepository.java
+/Users/lucasserrano/Downloads/SmartClinic_Project/src/main/java/com/smartclinic/controller/InsumoController.java
+/Users/lucasserrano/Downloads/SmartClinic_Project/src/main/java/com/smartclinic/service/InsumoService.java
+/Users/lucasserrano/Downloads/SmartClinic_Project/src/main/java/com/smartclinic/model/Insumo.java
+/Users/lucasserrano/Downloads/SmartClinic_Project/src/main/java/com/smartclinic/exception/GlobalExceptionHandler.java
+/Users/lucasserrano/Downloads/SmartClinic_Project/src/main/java/com/smartclinic/service/InsumoServiceImpl.java
+/Users/lucasserrano/Downloads/SmartClinic_Project/src/main/java/com/smartclinic/dto/InsumoCreateDTO.java
+/Users/lucasserrano/Downloads/SmartClinic_Project/src/main/java/com/smartclinic/SmartclinicApplication.java

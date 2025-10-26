@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Consulta de Insumos</title>
+</head>
+<body>
+<h1>Consulta de Insumos</h1>
+
+<a th:href="@{/insumos/cadastro}">Cadastrar Novo Insumo</a> |
+<a th:href="@{/insumos/relatorios}">Relatórios</a>
+<br/><br/>
+
+<table border="1">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>Quantidade</th>
+        <th>Quantidade Mínima</th>
+        <th>Validade</th>
+        <th>Categoria</th>
+        <th>Fornecedor</th>
+        <th>Ações</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="insumo : ${insumos}">
+        <td th:text="${insumo.id}"></td>
+        <td th:text="${insumo.nome}"></td>
+        <td th:text="${insumo.quantidade}"></td>
+        <td th:text="${insumo.quantidadeMinima}"></td>
+        <td th:text="${insumo.dataValidade}"></td>
+        <td th:text="${insumo.categoria}"></td>
+        <td th:text="${insumo.fornecedor}"></td>
+        <td>
+            <a th:href="@{'/insumos/editar/' + ${insumo.id}}">Editar</a> |
+            <a th:href="@{'/insumos/deletar/' + ${insumo.id}}">Deletar</a>
+        </td>
+    </tr>
+    </tbody>
+</table>
+
+<br/>
+<a th:href="@{/insumos/cadastro}">Cadastrar Novo Insumo</a>
+</body>
+</html>
